@@ -1,0 +1,4 @@
+[console_scripts]
+client = triangle_calculator.client:main
+server = triangle_calculator.server:main
+

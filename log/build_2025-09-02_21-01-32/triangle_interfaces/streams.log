@@ -1,0 +1,249 @@
+[0.006s] Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/pc/ros2_ws/src/triangle_interfaces -DCMAKE_INSTALL_PREFIX=/home/pc/ros2_ws/install/triangle_interfaces
+[0.040s] -- The C compiler identification is GNU 9.4.0
+[0.072s] -- The CXX compiler identification is GNU 9.4.0
+[0.075s] -- Check for working C compiler: /usr/bin/cc
+[0.120s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.121s] -- Detecting C compiler ABI info
+[0.164s] -- Detecting C compiler ABI info - done
+[0.170s] -- Detecting C compile features
+[0.170s] -- Detecting C compile features - done
+[0.172s] -- Check for working CXX compiler: /usr/bin/c++
+[0.215s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.216s] -- Detecting CXX compiler ABI info
+[0.261s] -- Detecting CXX compiler ABI info - done
+[0.267s] -- Detecting CXX compile features
+[0.268s] -- Detecting CXX compile features - done
+[0.268s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.281s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.281s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.376s] -- Found rosidl_default_generators: 1.0.1 (/opt/ros/foxy/share/rosidl_default_generators/cmake)
+[0.377s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.380s] -- Found rosidl_adapter: 1.3.1 (/opt/ros/foxy/share/rosidl_adapter/cmake)
+[0.429s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "1.1.1f")  
+[0.444s] -- Found FastRTPS: /opt/ros/foxy/include  
+[0.484s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.502s] -- Found builtin_interfaces: 1.0.0 (/opt/ros/foxy/share/builtin_interfaces/cmake)
+[0.544s] -- Found PythonInterp: /usr/bin/python3 (found version "3.8.10") 
+[0.614s] -- Found ament_cmake_ros: 0.9.2 (/opt/ros/foxy/share/ament_cmake_ros/cmake)
+[0.671s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.678s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.691s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3.5") 
+[0.692s] -- Found python_cmake_module: 0.8.1 (/opt/ros/foxy/share/python_cmake_module/cmake)
+[0.707s] -- Found PythonLibs: /usr/lib/x86_64-linux-gnu/libpython3.8.so (found suitable version "3.8.10", minimum required is "3.5") 
+[0.707s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[0.707s] -- Using PYTHON_INCLUDE_DIRS: /usr/include/python3.8
+[0.707s] -- Using PYTHON_LIBRARIES: /usr/lib/x86_64-linux-gnu/libpython3.8.so
+[0.718s] -- Found PythonExtra: .so  
+[0.746s] -- Configuring done
+[0.764s] -- Generating done
+[0.771s] -- Build files have been written to: /home/pc/ros2_ws/build/triangle_interfaces
+[0.776s] Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/pc/ros2_ws/src/triangle_interfaces -DCMAKE_INSTALL_PREFIX=/home/pc/ros2_ws/install/triangle_interfaces
+[0.776s] Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/pc/ros2_ws/build/triangle_interfaces -- -j16 -l16
+[0.797s] [35m[1mScanning dependencies of target triangle_interfaces__cpp[0m
+[0.797s] [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[0.803s] [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
+[0.981s] [  5%] Built target triangle_interfaces__cpp
+[0.984s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_generator_c[0m
+[0.987s] [  7%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[0.988s] [ 10%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[0.988s] [ 12%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[0.994s] [ 17%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_generator_c.dir/rosidl_generator_c/triangle_interfaces/srv/detail/calculate_area__functions.c.o[0m
+[0.994s] [ 17%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_generator_c.dir/rosidl_generator_c/triangle_interfaces/srv/detail/calculate_perimeter__functions.c.o[0m
+[1.047s] [ 20%] [32m[1mLinking C shared library libtriangle_interfaces__rosidl_generator_c.so[0m
+[1.077s] [ 20%] Built target triangle_interfaces__rosidl_generator_c
+[1.085s] [ 23%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[1.085s] [ 25%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[1.188s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_cpp[0m
+[1.203s] [ 28%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/triangle_interfaces/srv/calculate_perimeter__type_support.cpp.o[0m
+[1.204s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_introspection_cpp[0m
+[1.204s] [ 30%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/triangle_interfaces/srv/calculate_area__type_support.cpp.o[0m
+[1.217s] [ 33%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/triangle_interfaces/srv/detail/calculate_perimeter__type_support.cpp.o[0m
+[1.220s] [ 35%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/triangle_interfaces/srv/detail/calculate_area__type_support.cpp.o[0m
+[1.231s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_fastrtps_cpp[0m
+[1.253s] [ 38%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/triangle_interfaces/srv/detail/dds_fastrtps/calculate_area__type_support.cpp.o[0m
+[1.254s] [ 41%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/triangle_interfaces/srv/detail/dds_fastrtps/calculate_perimeter__type_support.cpp.o[0m
+[1.307s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_c[0m
+[1.319s] [ 43%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/triangle_interfaces/srv/calculate_perimeter__type_support.cpp.o[0m
+[1.321s] [ 46%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/triangle_interfaces/srv/calculate_area__type_support.cpp.o[0m
+[1.351s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_introspection_c[0m
+[1.364s] [ 48%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/triangle_interfaces/srv/detail/calculate_area__type_support.c.o[0m
+[1.364s] [ 51%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/triangle_interfaces/srv/detail/calculate_perimeter__type_support.c.o[0m
+[1.379s] [ 53%] [32m[1mLinking CXX shared library libtriangle_interfaces__rosidl_typesupport_c.so[0m
+[1.399s] [ 56%] [32m[1mLinking C shared library libtriangle_interfaces__rosidl_typesupport_introspection_c.so[0m
+[1.419s] [ 56%] Built target triangle_interfaces__rosidl_typesupport_c
+[1.430s] [ 56%] Built target triangle_interfaces__rosidl_typesupport_introspection_c
+[1.493s] [ 58%] [32m[1mLinking CXX shared library libtriangle_interfaces__rosidl_typesupport_introspection_cpp.so[0m
+[1.546s] [ 58%] Built target triangle_interfaces__rosidl_typesupport_introspection_cpp
+[1.574s] [ 61%] [32m[1mLinking CXX shared library libtriangle_interfaces__rosidl_typesupport_cpp.so[0m
+[1.603s] [ 61%] Built target triangle_interfaces__rosidl_typesupport_cpp
+[1.641s] [ 64%] [32m[1mLinking CXX shared library libtriangle_interfaces__rosidl_typesupport_fastrtps_cpp.so[0m
+[1.691s] [ 64%] Built target triangle_interfaces__rosidl_typesupport_fastrtps_cpp
+[1.696s] [ 66%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+[1.844s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_fastrtps_c[0m
+[1.854s] [ 69%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/triangle_interfaces/srv/detail/calculate_area__type_support_c.cpp.o[0m
+[1.854s] [ 71%] [32mBuilding CXX object CMakeFiles/triangle_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/triangle_interfaces/srv/detail/calculate_perimeter__type_support_c.cpp.o[0m
+[2.039s] [ 74%] [32m[1mLinking CXX shared library libtriangle_interfaces__rosidl_typesupport_fastrtps_c.so[0m
+[2.089s] [ 74%] Built target triangle_interfaces__rosidl_typesupport_fastrtps_c
+[2.094s] [35m[1mScanning dependencies of target triangle_interfaces[0m
+[2.099s] [ 74%] Built target triangle_interfaces
+[2.105s] [35m[1mScanning dependencies of target triangle_interfaces__py[0m
+[2.110s] [ 76%] [34m[1mGenerating Python code for ROS interfaces[0m
+[2.407s] [ 76%] Built target triangle_interfaces__py
+[2.412s] [35m[1mScanning dependencies of target triangle_interfaces__python[0m
+[2.428s] [ 79%] [32mBuilding C object CMakeFiles/triangle_interfaces__python.dir/rosidl_generator_py/triangle_interfaces/srv/_calculate_area_s.c.o[0m
+[2.428s] [ 82%] [32mBuilding C object CMakeFiles/triangle_interfaces__python.dir/rosidl_generator_py/triangle_interfaces/srv/_calculate_perimeter_s.c.o[0m
+[2.486s] [ 84%] [32m[1mLinking C shared library rosidl_generator_py/triangle_interfaces/libtriangle_interfaces__python.so[0m
+[2.509s] [ 84%] Built target triangle_interfaces__python
+[2.515s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_c__pyext[0m
+[2.515s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_introspection_c__pyext[0m
+[2.516s] [35m[1mScanning dependencies of target triangle_interfaces__rosidl_typesupport_fastrtps_c__pyext[0m
+[2.527s] [ 87%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_typesupport_c__pyext.dir/rosidl_generator_py/triangle_interfaces/_triangle_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[2.527s] [ 89%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_typesupport_introspection_c__pyext.dir/rosidl_generator_py/triangle_interfaces/_triangle_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[2.528s] [ 92%] [32mBuilding C object CMakeFiles/triangle_interfaces__rosidl_typesupport_fastrtps_c__pyext.dir/rosidl_generator_py/triangle_interfaces/_triangle_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[2.585s] [100%] [32m[1mLinking C shared library rosidl_generator_py/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so[0m
+[2.585s] [100%] [32m[1mLinking CXX shared library rosidl_generator_py/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so[0m
+[2.585s] [100%] [32m[1mLinking C shared library rosidl_generator_py/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so[0m
+[2.608s] [100%] Built target triangle_interfaces__rosidl_typesupport_c__pyext
+[2.608s] [100%] Built target triangle_interfaces__rosidl_typesupport_introspection_c__pyext
+[2.623s] [100%] Built target triangle_interfaces__rosidl_typesupport_fastrtps_c__pyext
+[2.631s] Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/pc/ros2_ws/build/triangle_interfaces -- -j16 -l16
+[2.637s] Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/pc/ros2_ws/build/triangle_interfaces
+[2.642s] -- Install configuration: ""
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/ament_index/resource_index/rosidl_interfaces/triangle_interfaces
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg/rosidl_generator_c__visibility_control.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__struct.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__functions.c
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__type_support.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__type_support.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__struct.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__functions.c
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__functions.h
+[2.642s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__functions.h
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/calculate_perimeter.h
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/calculate_area.h
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/library_path.sh
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/library_path.dsv
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_generator_c.so
+[2.643s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_generator_c.so" to ""
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__rosidl_typesupport_fastrtps_c.h
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__rosidl_typesupport_fastrtps_c.h
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_fastrtps_c.so
+[2.643s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_fastrtps_c.so" to ""
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg
+[2.643s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+[2.643s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__rosidl_typesupport_fastrtps_cpp.hpp
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/dds_fastrtps
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__rosidl_typesupport_fastrtps_cpp.hpp
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_fastrtps_cpp.so
+[2.644s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_fastrtps_cpp.so" to ""
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg/rosidl_typesupport_introspection_c__visibility_control.h
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__type_support.c
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__rosidl_typesupport_introspection_c.h
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__type_support.c
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__rosidl_typesupport_introspection_c.h
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_introspection_c.so
+[2.644s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_introspection_c.so" to ""
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_c.so
+[2.644s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_c.so" to ""
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.644s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg
+[2.644s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp
+[2.645s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.645s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__type_support.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__traits.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__struct.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__traits.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__builder.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__struct.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__builder.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__type_support.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/calculate_perimeter.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/calculate_area.hpp
+[2.645s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces
+[2.645s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv
+[2.645s] -- Up-to-date: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__rosidl_typesupport_introspection_cpp.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__type_support.cpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_area__rosidl_typesupport_introspection_cpp.hpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/include/triangle_interfaces/srv/detail/calculate_perimeter__type_support.cpp
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_introspection_cpp.so
+[2.645s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_introspection_cpp.so" to ""
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_cpp.so
+[2.645s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__rosidl_typesupport_cpp.so" to ""
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/pythonpath.sh
+[2.645s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/pythonpath.dsv
+[2.646s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/__init__.py
+[2.663s] Compiling '/home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/__init__.py'...
+[2.665s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv
+[2.665s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv/__init__.py
+[2.665s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv/_calculate_perimeter.py
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv/_calculate_perimeter_s.c
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv/_calculate_area.py
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/srv/_calculate_area_s.c
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so
+[2.666s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_fastrtps_c.cpython-38-x86_64-linux-gnu.so" to ""
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so
+[2.666s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_introspection_c.cpython-38-x86_64-linux-gnu.so" to ""
+[2.666s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so
+[2.667s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/python3.8/site-packages/triangle_interfaces/triangle_interfaces_s__rosidl_typesupport_c.cpython-38-x86_64-linux-gnu.so" to ""
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__python.so
+[2.667s] -- Set runtime path of "/home/pc/ros2_ws/install/triangle_interfaces/lib/libtriangle_interfaces__python.so" to ""
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculateArea.idl
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculatePerimeter.idl
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculateArea.srv
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculateArea_Request.msg
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculateArea_Response.msg
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculatePerimeter.srv
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculatePerimeter_Request.msg
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/srv/CalculatePerimeter_Response.msg
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/ament_index/resource_index/package_run_dependencies/triangle_interfaces
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/ament_index/resource_index/parent_prefix_path/triangle_interfaces
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/ament_prefix_path.sh
+[2.667s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/ament_prefix_path.dsv
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/path.sh
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/environment/path.dsv
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/local_setup.bash
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/local_setup.sh
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/local_setup.zsh
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/local_setup.dsv
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/package.dsv
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/ament_index/resource_index/packages/triangle_interfaces
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_generator_cExport.cmake
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_generator_cExport-noconfig.cmake
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_introspection_cExport.cmake
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_introspection_cExport-noconfig.cmake
+[2.668s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_cExport.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_cExport-noconfig.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_generator_cppExport.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_introspection_cppExport.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_cppExport.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfaces__rosidl_typesupport_cppExport-noconfig.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/rosidl_cmake-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/ament_cmake_export_dependencies-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/ament_cmake_export_libraries-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/ament_cmake_export_targets-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/ament_cmake_export_include_directories-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfacesConfig.cmake
+[2.669s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/cmake/triangle_interfacesConfig-version.cmake
+[2.670s] -- Installing: /home/pc/ros2_ws/install/triangle_interfaces/share/triangle_interfaces/package.xml
+[2.672s] Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/pc/ros2_ws/build/triangle_interfaces

@@ -1,0 +1,7 @@
+{
+  "package_name": "triangle_interfaces",
+  "non_idl_tuples": [
+    "/home/pc/ros2_ws/src/triangle_interfaces:srv/CalculateArea.srv",
+    "/home/pc/ros2_ws/src/triangle_interfaces:srv/CalculatePerimeter.srv"
+  ]
+}

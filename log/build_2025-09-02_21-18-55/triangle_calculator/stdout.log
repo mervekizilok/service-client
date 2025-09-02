@@ -1,0 +1,39 @@
+running egg_info
+creating ../../build/triangle_calculator/triangle_calculator.egg-info
+writing ../../build/triangle_calculator/triangle_calculator.egg-info/PKG-INFO
+writing dependency_links to ../../build/triangle_calculator/triangle_calculator.egg-info/dependency_links.txt
+writing entry points to ../../build/triangle_calculator/triangle_calculator.egg-info/entry_points.txt
+writing requirements to ../../build/triangle_calculator/triangle_calculator.egg-info/requires.txt
+writing top-level names to ../../build/triangle_calculator/triangle_calculator.egg-info/top_level.txt
+writing manifest file '../../build/triangle_calculator/triangle_calculator.egg-info/SOURCES.txt'
+reading manifest file '../../build/triangle_calculator/triangle_calculator.egg-info/SOURCES.txt'
+writing manifest file '../../build/triangle_calculator/triangle_calculator.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/pc/ros2_ws/build/triangle_calculator/build
+creating /home/pc/ros2_ws/build/triangle_calculator/build/lib
+creating /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator
+copying triangle_calculator/__init__.py -> /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator
+copying triangle_calculator/server.py -> /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator
+copying triangle_calculator/client.py -> /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator
+running install
+running install_lib
+creating /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator
+copying /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator/__init__.py -> /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator
+copying /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator/server.py -> /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator
+copying /home/pc/ros2_ws/build/triangle_calculator/build/lib/triangle_calculator/client.py -> /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator
+byte-compiling /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator/__init__.py to __init__.cpython-38.pyc
+byte-compiling /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator/server.py to server.cpython-38.pyc
+byte-compiling /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator/client.py to client.cpython-38.pyc
+running install_data
+creating /home/pc/ros2_ws/install/triangle_calculator/share/ament_index
+creating /home/pc/ros2_ws/install/triangle_calculator/share/ament_index/resource_index
+creating /home/pc/ros2_ws/install/triangle_calculator/share/ament_index/resource_index/packages
+copying resource/triangle_calculator -> /home/pc/ros2_ws/install/triangle_calculator/share/ament_index/resource_index/packages
+copying package.xml -> /home/pc/ros2_ws/install/triangle_calculator/share/triangle_calculator
+running install_egg_info
+Copying ../../build/triangle_calculator/triangle_calculator.egg-info to /home/pc/ros2_ws/install/triangle_calculator/lib/python3.8/site-packages/triangle_calculator-0.0.0-py3.8.egg-info
+running install_scripts
+Installing client script to /home/pc/ros2_ws/install/triangle_calculator/lib/triangle_calculator
+Installing server script to /home/pc/ros2_ws/install/triangle_calculator/lib/triangle_calculator
+writing list of installed files to '/home/pc/ros2_ws/build/triangle_calculator/install.log'

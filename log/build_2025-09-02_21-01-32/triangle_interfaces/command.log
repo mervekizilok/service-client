@@ -1,0 +1,6 @@
+Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/pc/ros2_ws/src/triangle_interfaces -DCMAKE_INSTALL_PREFIX=/home/pc/ros2_ws/install/triangle_interfaces
+Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/pc/ros2_ws/src/triangle_interfaces -DCMAKE_INSTALL_PREFIX=/home/pc/ros2_ws/install/triangle_interfaces
+Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/pc/ros2_ws/build/triangle_interfaces -- -j16 -l16
+Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/pc/ros2_ws/build/triangle_interfaces -- -j16 -l16
+Invoking command in '/home/pc/ros2_ws/build/triangle_interfaces': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/pc/ros2_ws/build/triangle_interfaces
+Invoked command in '/home/pc/ros2_ws/build/triangle_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/pc/ros2_ws/build/triangle_interfaces

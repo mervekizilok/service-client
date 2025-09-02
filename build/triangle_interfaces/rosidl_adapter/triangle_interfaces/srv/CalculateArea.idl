@@ -1,0 +1,19 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from triangle_interfaces/srv/CalculateArea.srv
+// generated code does not contain a copyright notice
+
+
+module triangle_interfaces {
+  module srv {
+    struct CalculateArea_Request {
+      double base;
+
+      double height;
+    };
+    struct CalculateArea_Response {
+      double area;
+
+      string message;
+    };
+  };
+};

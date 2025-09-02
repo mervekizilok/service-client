@@ -1,0 +1,21 @@
+// generated from rosidl_adapter/resource/srv.idl.em
+// with input from triangle_interfaces/srv/CalculatePerimeter.srv
+// generated code does not contain a copyright notice
+
+
+module triangle_interfaces {
+  module srv {
+    struct CalculatePerimeter_Request {
+      double side1;
+
+      double side2;
+
+      double side3;
+    };
+    struct CalculatePerimeter_Response {
+      double perimeter;
+
+      string message;
+    };
+  };
+};

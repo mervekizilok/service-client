@@ -1,0 +1,4 @@
+source;share/triangle_interfaces/local_setup.bash
+source;share/triangle_interfaces/local_setup.dsv
+source;share/triangle_interfaces/local_setup.sh
+source;share/triangle_interfaces/local_setup.zsh
